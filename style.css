@@ -20,3 +20,5 @@ ul.check li:before{content:"\2713";position:absolute;left:.85rem;color:#0e7490;f
 .prod{background:#fff;border:1px solid #dde4ec;border-radius:.8rem;padding:1.1rem;display:flex;flex-direction:column}.prod h3{margin:.1rem 0 .4rem;font-size:1.05rem}.prod p{color:#486581;margin:0 0 .8rem;flex:1}.prod .btn{margin:0;text-align:center}
 article h2{margin-top:1.6rem}article p{max-width:42rem}.meta{color:#52606d;font-size:.9rem}.disc{font-size:.88rem;color:#52606d;border-left:3px solid #0e7490;padding-left:.8rem;margin:1.2rem 0}
 footer{background:#0c3a4a;color:#c5d3e0;padding:1.6rem 0;font-size:.9rem}footer a{color:#fff}
+
+.brand::before{content:"";display:inline-block;width:26px;height:26px;margin-right:.45rem;vertical-align:-6px;background:url(/logo.svg) no-repeat center/contain}
